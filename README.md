@@ -27,7 +27,7 @@ python main.py
 👨‍💻 Author
 
 Created as a beginner Python programming project.
-Created by ** Shrikant Patel **
+Created by *Shrikant Patel*
 
 GitHub:[shrikantpatel9340-cloud]
 
